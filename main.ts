@@ -1,8 +1,10 @@
-import * as fs from "node:fs/promises";
+import { mkdir, writeFile } from "node:fs/promises";
 import { join } from "node:path";
 import { entry } from "./line.ts";
 
-(async () => {
-  await fs.mkdir("/output", { recursive: true });
-  await fs.writeFile("/output/entry.txt", entry, "utf-8");
-})();
+async function emit(): Promise<void> {
+  await mkdir("/output", { recursive: true });
+  await writeFile("/output/entry.txt", entry, "utf-8");
+}
+
+emit().then(() => {});
