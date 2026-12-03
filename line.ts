@@ -1,0 +1,2 @@
+// The sunscreen pitch: a deadline-driven coffin lid for the undead
+export const entry = "SPF 50, Your Unholiness: because the sunrise is not your enemy — it is a deadline, and this cream is the only coffin lid that opens from the outside.";
